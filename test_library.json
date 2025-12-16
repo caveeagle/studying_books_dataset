@@ -1,0 +1,66 @@
+
+{
+  "book_id": "OL16817509W",
+  "book_title": "Me Before You",
+  "authors": [
+    {
+      "author_name": "Jojo Moyes",
+      "birth_year": 1969
+    },
+    {
+      "author_name": "Various",
+      "birth_year": null
+    }
+  ],
+  "genres": [
+    "Young women",
+    "FICTION / Contemporary Women",
+    "Fiction",
+    "Fiction, women",
+    "Fiction, romance, contemporary",
+    "Young women, fiction",
+    "People with disabilities, fiction",
+    "Contemporary Women",
+    "Entrepreneurship",
+    "Contemporary",
+    "Emotions",
+    "Romance",
+    "People with disabilities",
+    "Love stories",
+    "Large type books",
+    "New York Times bestseller",
+    "New York Times reviewed",
+    "Interpersonal relations",
+    "Man-woman relationships",
+    "Romance fiction",
+    "Life change events",
+    "Success",
+    "Relaciones hombre-mujer",
+    "Ficcion",
+    "Specimens",
+    "Exito",
+    "English language",
+    "Spanish language materials",
+    "Translations",
+    "Novela"
+  ],
+  "borrowers": [
+    {
+      "borrower_id": 170,
+      "library_id": "user4881",
+      "borrower_name": "Royal Boone"
+    },
+    {
+      "borrower_id": 130,
+      "library_id": "user5313",
+      "borrower_name": "Irwin Huff"
+    }
+  ],
+  "ratings": [
+    5, 4, 4, 5, 5, 5, 5, 2, 3, 5, 4, 1, 4, 5, 5, 1, 3, 3, 5, 5,
+    4, 3, 5, 2, 4, 4, 5, 1, 5, 1, 4, 4, 5, 5, 4, 5, 4, 5, 5, 5,
+    5, 3, 5, 5, 5, 2, 5, 4, 4, 4, 5, 5, 5, 2, 1, 4, 4, 4, 5, 5,
+    5, 5
+  ]
+}
+
